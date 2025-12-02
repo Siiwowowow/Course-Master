@@ -2,12 +2,14 @@
 
 import { useState } from "react";
 import DashboardSidebar from "./dashBoardSlider/DashboardSidebar";
+import PrivateRoute from "@/hooks/PrivateRoute";
 
 export default function DashboardLayoutClient({ children }) {
   const [open, setOpen] = useState(true);
 
   return (
-    <div className="flex min-h-screen bg-base-100 transition-all duration-300">
+    <PrivateRoute>
+       <div className="flex min-h-screen bg-base-100 transition-all duration-300">
       {/* Sidebar */}
       <DashboardSidebar open={open} setOpen={setOpen} />
 
@@ -20,5 +22,8 @@ export default function DashboardLayoutClient({ children }) {
         <div className="p-4 lg:p-6 min-h-screen">{children}</div>
       </main>
     </div>
+    </PrivateRoute>
+    
+   
   );
 }

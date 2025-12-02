@@ -36,8 +36,9 @@ export default function Navbar() {
   const baseNavLinks = [
     { name: "Home", href: "/", icon: <FaHome /> },
     { name: "Courses", href: "/courses", icon: <FaBook /> },
-    { name: "Instructors", href: "/teachers", icon: <GiTeacher /> },
-    { name: "Dashboard", href: "/dashboard", icon: <FaTachometerAlt />, authRequired: true }, // Added authRequired flag
+    
+    { name: "Dashboard", href: "/dashboard", icon: <FaTachometerAlt />, authRequired: true },
+    { name: "Instructors", href: "/teachers", icon: <GiTeacher /> }, // Added authRequired flag
     { name: "Contact", href: "/contact", icon: <FaPhoneAlt /> },
     { name: "Community", href: "/community", icon: <FaInfoCircle /> }, // 
     

@@ -86,7 +86,7 @@ export default function Teachers() {
   ];
 
   return (
-    <PrivateRoute>
+    
 
     <section className={`${banglaFont.className} max-w-7xl mx-auto px-4 py-16`}>
       {/* 🌟 Section Heading */}
@@ -146,6 +146,6 @@ export default function Teachers() {
         ))}
       </div>
     </section>
-    </PrivateRoute>
+    
   );
 }
